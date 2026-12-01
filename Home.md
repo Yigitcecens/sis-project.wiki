@@ -2,41 +2,29 @@
 
 Şefik Yiğit Çeçen - 230304052
 
-## İlk hafta ilerleme notu
+## İlk hafta — 2 Aralık 2026
 
-İlk kontrol: 2 Aralık 2026. Not tarihi: 1 Aralık 2026.
+Okul e-postalı GitHub hesabı doğrulandı. main/develop dalları, başlangıç C++ uygulaması, öğrenci modeli, CMake, Dockerfile ve start.sh/stop.sh iskeletleri hazırlandı. README, INSTALL, MANUAL ve iş planı eklendi. Üç issue açıldı; ilk geliştirmeler PR üzerinden ana dala alındı. Depo herkese açıktır.
 
-Bu aşamada proje planı ve derlenebilir C++ başlangıç yapısı hazırlandı. PostgreSQL bağlantısı ve CRUD komutları sonraki aşamalarda eklenecek.
+## Ortam kontrolü
 
-### Tamamlanan işler
+Docker derlemesinde eksik make paketi bulundu ve düzeltildi. Ubuntu üzerinde C++ derlemesi, ShellCheck, Docker imajı derlemesi, konteyner içinde --help/--version ve libpqxx geliştirme paketi kontrolü başarılı geçti.
 
-- Okul e-postalı GitHub hesabı doğrulandı.
-- main, develop ve özellik dalları oluşturuldu.
-- CMake, öğrenci veri modeli ve başlangıç CLI uygulaması eklendi.
-- README, INSTALL, MANUAL ve üç aşamalı iş planı hazırlandı.
-- İlk Dockerfile ve start.sh/stop.sh iskeletleri eklendi.
-- GitHub Projects panosu ve başlangıç görevleri oluşturuldu.
-- İlk geliştirmeler PR üzerinden ana dala alındı.
-- Depo öğretim elemanının görebilmesi için herkese açık hale getirildi.
+[Başarılı CI](https://github.com/Yigitcecens/sis-project/actions/runs/46550344953) · [Ortam PR](https://github.com/Yigitcecens/sis-project/pull/7)
 
-### Kontrol sonuçları
+Bu kontroller GitHub Actions ortamında çalıştırıldı. Yerel Mac üzerinde Docker kurulumu ayrıca gerekir. Dev Container yapılandırması depoda bulunur.
 
-C++ derlemesi, CLI yardım/sürüm çıktıları ve ShellCheck başarılı: https://github.com/Yigitcecens/sis-project/actions/runs/46547266973
+## Bağlantılar
 
-Docker imajını derleyip çalıştıran ve libpqxx geliştirme paketini doğrulayan ek kontrol PR #7 üzerinden yürütülüyor. Sonuç tamamlanınca bu nota eklenecek.
+- [Depo](https://github.com/Yigitcecens/sis-project)
+- [Proje panosu](https://github.com/users/Yigitcecens/projects/1)
+- [İlk geliştirme](https://github.com/Yigitcecens/sis-project/pull/4)
+- [Ana dala aktarım](https://github.com/Yigitcecens/sis-project/pull/5)
 
-### Bağlantılar
+## Kalan hesap işlemi
 
-- [Proje deposu](https://github.com/Yigitcecens/sis-project)
-- [İş panosu](https://github.com/users/Yigitcecens/projects/1)
-- [İlk geliştirme PRı](https://github.com/Yigitcecens/sis-project/pull/4)
-- [İlk kontrolün ana dala aktarılması](https://github.com/Yigitcecens/sis-project/pull/5)
+Docker Hub hesabının okul e-postasıyla oluşturulması ve doğrulanması henüz tamamlanmadı.
 
-### Sıradaki işler
+## Sonraki haftalar
 
-- Docker Hub hesabını okul e-postasıyla oluşturmak.
-- Özel Docker ağı ve kalıcı veri volumeü oluşturmak.
-- PostgreSQL hazırlık kontrolü ve uygulama konteynerini başlatmak.
-- libpqxx bağlantısı ve CRUD komutlarını geliştirmek.
-
-Teknik görevler Issues içinde, durumları Projects panosunda takip edilecek.
+Docker ağı, kalıcı veri volume'ü, PostgreSQL hazırlık kontrolü, libpqxx bağlantısı, CRUD ve testler geliştirilecek. Teknik görevler Issues ve Projects üzerinde takip edilecek.
