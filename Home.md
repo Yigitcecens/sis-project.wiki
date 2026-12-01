@@ -21,9 +21,9 @@ Bu kontroller GitHub Actions ortamında çalıştırıldı. Yerel Mac üzerinde 
 - [İlk geliştirme](https://github.com/Yigitcecens/sis-project/pull/4)
 - [Ana dala aktarım](https://github.com/Yigitcecens/sis-project/pull/5)
 
-## Kalan hesap işlemi
+## Docker Hub hesabı
 
-Docker Hub hesabının okul e-postasıyla oluşturulması ve doğrulanması henüz tamamlanmadı.
+Docker Hub kullanıcı adı: yigitcecens. Okul e-postasıyla hesap oluşturuldu ve e-posta ayarında VERIFIED durumu kontrol edildi. İlk uygulama imajının yayımlanması ikinci hafta planındadır.
 
 ## Sonraki haftalar
 
